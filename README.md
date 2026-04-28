@@ -122,11 +122,11 @@ Push модель
 
 ## Задание 7 
 
-![скриншот веб-интерфейса ПО chronograf]()
+![скриншот веб-интерфейса ПО chronograf](https://github.com/YuriKopshev/monitoring_HW/blob/main/img/task7.png)
 
 ## Задание 8 и 9 
 
-![скриншот всех метрик]()
+![скриншот всех метрик](https://github.com/YuriKopshev/monitoring_HW/blob/main/img/metrics.png)
 
 
 ---
